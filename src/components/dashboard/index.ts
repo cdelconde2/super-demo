@@ -1,0 +1,6 @@
+export { DemoDashboardShell } from './demo-dashboard-shell'
+export { NavSidebar, navSections, bottomNavItems, findActiveNavInfo } from './nav-sidebar'
+export { TopBar } from './top-bar'
+export { SuperLogo, SuperLogoMark } from './super-logo'
+export type { NavSection, NavItem, NavSubItem, BottomNavItem } from './nav-sidebar'
+export type { CurrentPageInfo } from './top-bar'
