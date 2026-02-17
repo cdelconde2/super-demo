@@ -79,7 +79,7 @@
         "created_at": "2026-02-06T10:00:00Z",
         "updated_at": "2026-02-15T10:00:00Z",
         "data": {
-          "content": "<h1>Super easy to start</h1><p>Enterprise software has a reputation: expensive, slow to implement, and requiring an army of consultants. Super breaks that mold.</p><h2>Our promise</h2><p>You can go from signing up to productive use in <strong>30 minutes or less</strong>. No implementation fees. No consultants. No waiting months for \"onboarding.\"</p><h2>In this section</h2><ul><li><span data-mention=\"\" data-id=\"note-30-minutes\" data-type=\"note\" data-label=\"From signup to happiness in 30 minutes\">#From signup to happiness in 30 minutes</span> – Our rapid onboarding process</li><li><span data-mention=\"\" data-id=\"note-no-fees\" data-type=\"note\" data-label=\"No implementation fees or delays\">#No implementation fees or delays</span> – Why we're different from traditional enterprise software</li><li><span data-mention=\"\" data-id=\"note-connect-data\" data-type=\"note\" data-label=\"Connect all your data in seconds\">#Connect all your data in seconds</span> – Easy data import and integrations</li><li><span data-mention=\"\" data-id=\"note-invite-team\" data-type=\"note\" data-label=\"Invite everyone in your team\">#Invite everyone in your team</span> – Simple team management</li></ul>",
+          "content": "<h1>Super easy to start</h1><p>Enterprise software has a reputation: expensive, slow to implement, and requiring an army of consultants. Super breaks that mold.</p><h2>Our promise</h2><p>You can go from signing up to productive use in <strong>30 minutes or less</strong>. No implementation fees. No consultants. No waiting months for \"onboarding.\"</p><h2>In this section</h2><ul><li><span data-mention=\"\" data-id=\"note-30-minutes\" data-type=\"note\" data-label=\"From signup to happiness in 30 minutes\">#From signup to happiness in 30 minutes</span> – Our rapid onboarding process</li><li><span data-mention=\"\" data-id=\"note-no-fees\" data-type=\"note\" data-label=\"No implementation fees or delays\">#No implementation fees or delays</span> – Why we're different from traditional enterprise software</li><li><span data-mention=\"\" data-id=\"note-connect-data\" data-type=\"note\" data-label=\"Connect all your data in seconds\">#Connect all your data in seconds</span> – Easy data import and integrations</li><li><span data-mention=\"\" data-id=\"note-invite-team\" data-type=\"note\" data-label=\"Invite everyone in your team\">#Invite everyone in your team</span> – Simple team management</li><li><span data-mention=\"\" data-id=\"note-data-storage\" data-type=\"note\" data-label=\"Your data, your rules\">#Your data, your rules</span> – Data storage options and compliance</li><li><span data-mention=\"\" data-id=\"note-pricing\" data-type=\"note\" data-label=\"Mix & Match pricing\">#Mix & Match pricing</span> – Flexible plans for every team member</li></ul>",
           "icon": "🎯"
         }
       },
@@ -91,7 +91,7 @@
         "updated_at": "2026-02-15T10:00:00Z",
         "data": {
           "parent_note_id": "note-easy-start",
-          "content": "<h1>From signup to happiness in 30 minutes</h1><p>Here's exactly what happens when you sign up for Super:</p><h2>Minutes 0-5: Create your workspace</h2><ol><li>Enter your email and create a password</li><li>Name your organization</li><li>Choose your industry (helps us customize your experience)</li><li>Your workspace is ready!</li></ol><h2>Minutes 5-15: Import your data</h2><ul><li>Upload your existing contacts from a CSV or connect to your current CRM</li><li>Import your notes from Notion, Google Docs, or plain files</li><li>Connect your email for automatic contact sync</li></ul><h2>Minutes 15-25: Customize your workflow</h2><ul><li>Set up your sales pipeline stages</li><li>Create your first project board</li><li>Invite your team members</li></ul><h2>Minutes 25-30: Start working!</h2><p>You're ready to go. Create your first note, add your first contact, or start chatting with your team. The AI assistant is there to help if you get stuck.</p><h2>Why so fast?</h2><p>We built Super to be intuitive. If you've used any modern web app, you already know how to use Super. No training required.</p>",
+          "content": "<h1>From signup to happiness in 30 minutes</h1><p>Here's exactly what happens when you sign up for Super:</p><h2>Minutes 0-5: Create your workspace</h2><ol><li>Enter your email and create a password</li><li>Name your organization</li><li>Choose your industry (helps us customize your experience)</li><li>Your workspace is ready!</li></ol><h2>Minutes 5-15: Import your data</h2><ul><li>Connect your email for automatic contact sync</li><li>Upload your existing contacts from a CSV or connect to your current CRM</li><li>Import your notes from Notion, Google Docs, or plain files</li></ul><h2>Minutes 15-25: Customize your workflow</h2><ul><li>Set up your sales pipeline stages</li><li>Create your first project board</li><li>Invite your team members</li></ul><h2>Minutes 25-30: Start working!</h2><p>You're ready to go. Create your first note, add your first contact, or start chatting with your team. The AI assistant is there to help if you get stuck.</p><h2>Why so fast?</h2><p>We built Super to be intuitive. If you've used any modern web app, you already know how to use Super. No training required.</p>",
           "icon": "⏱️"
         }
       },
@@ -103,7 +103,7 @@
         "updated_at": "2026-02-14T10:00:00Z",
         "data": {
           "parent_note_id": "note-easy-start",
-          "content": "<h1>No implementation fees or delays</h1><p>Traditional enterprise software comes with a dirty secret: the price you see isn't the price you pay.</p><h2>The traditional enterprise model</h2><table><tr><td>Software license</td><td>$50,000/year</td></tr><tr><td>Implementation partner</td><td>$100,000</td></tr><tr><td>Customization</td><td>$75,000</td></tr><tr><td>Training</td><td>$25,000</td></tr><tr><td>Ongoing support</td><td>$30,000/year</td></tr><tr><td><strong>Total Year 1</strong></td><td><strong>$280,000</strong></td></tr></table><p>Oh, and it takes 6-12 months before you can use it.</p><h2>The Super model</h2><table><tr><td>Super subscription</td><td>$49/user/month</td></tr><tr><td>Implementation</td><td>$0 (you do it in 30 mins)</td></tr><tr><td>Training</td><td>$0 (intuitive design)</td></tr><tr><td>Support</td><td>$0 (included)</td></tr></table><p>Start using it today. Cancel anytime.</p><h2>Why the difference?</h2><p>We built Super for the modern era. Software should be simple, not require a consulting engagement. If your tool needs a 6-month implementation, the tool is the problem.</p>",
+          "content": "<h1>No implementation fees or delays</h1><p>Traditional enterprise software comes with a dirty secret: the price you see isn't the price you pay.</p><h2>The traditional enterprise model</h2><ul><li>Software license — $50,000/year</li><li>Implementation partner — $100,000</li><li>Customization — $75,000</li><li>Training — $25,000</li><li>Ongoing support — $30,000/year</li><li><strong>Total Year 1 — $280,000</strong></li></ul><p>Oh, and it takes 6-12 months before you can use it.</p><h2>The Super model</h2><ul><li>Super subscription — $49/user/month</li><li>Implementation — $0 (you do it in 30 mins)</li><li>Training — $0 (intuitive design)</li><li>Support — $0 (included)</li></ul><p>Start using it today. Cancel anytime.</p><h2>Why the difference?</h2><p>We built Super for the modern era. Software should be simple, not require a consulting engagement. If your tool needs a 6-month implementation, the tool is the problem.</p>",
           "icon": "💸"
         }
       },
@@ -115,7 +115,7 @@
         "updated_at": "2026-02-13T10:00:00Z",
         "data": {
           "parent_note_id": "note-easy-start",
-          "content": "<h1>Connect all your data in seconds</h1><p>Switching tools doesn't mean starting from scratch. Super makes it easy to bring your existing data with you.</p><h2>One-click imports</h2><ul><li><strong>Contacts:</strong> Import from Salesforce, HubSpot, CSV, or Excel</li><li><strong>Notes:</strong> Import from Notion, Google Docs, Evernote, or Markdown files</li><li><strong>Projects:</strong> Import from Asana, Trello, or Monday.com</li><li><strong>Files:</strong> Connect Google Drive, Dropbox, or OneDrive</li></ul><h2>Real-time integrations</h2><p>Super connects to your existing tools for continuous sync:</p><ul><li>📧 <strong>Email:</strong> Gmail, Outlook – automatically log email conversations</li><li>📅 <strong>Calendar:</strong> Google Calendar, Outlook – schedule from Super</li><li>💳 <strong>Payments:</strong> Stripe – track payments and invoices</li><li>📊 <strong>Analytics:</strong> Google Analytics – website visitor data</li></ul><h2>API and webhooks</h2><p>For custom integrations, Super has a full REST API and webhook support. Connect anything.</p>",
+          "content": "<h1>Connect all your data in seconds</h1><p>Switching tools doesn't mean starting from scratch. Super makes it easy to bring your existing data with you.</p><h2>One-click imports</h2><ul><li><strong>Contacts:</strong> Import from Salesforce, HubSpot, CSV, or Excel</li><li><strong>Notes:</strong> Import from Notion, Google Docs, Evernote, or Markdown files</li><li><strong>Projects:</strong> Import from Asana, Trello, or Monday.com</li></ul><h2>Real-time integrations</h2><p>Super connects to your existing tools for continuous sync:</p><ul><li>📧 <strong>Email:</strong> Gmail, Outlook – automatically log email conversations</li><li>📅 <strong>Calendar:</strong> Google Calendar, Outlook – schedule from Super</li><li>💳 <strong>Payments:</strong> Stripe – track payments and invoices</li><li>📊 <strong>Analytics:</strong> Google Analytics – website visitor data</li></ul><h2>API and webhooks</h2><p>For custom integrations, Super has a full REST API and webhook support. Connect anything.</p>",
           "icon": "🔗"
         }
       },
@@ -127,8 +127,32 @@
         "updated_at": "2026-02-12T10:00:00Z",
         "data": {
           "parent_note_id": "note-easy-start",
-          "content": "<h1>Invite everyone in your team</h1><p>Super is built for teams. Adding people takes seconds.</p><h2>Simple team management</h2><ol><li>Go to Settings → Team Members</li><li>Click \"Invite\"</li><li>Enter email addresses</li><li>Choose their role (Admin, Member, or Guest)</li><li>They get an email and can start immediately</li></ol><h2>Roles explained</h2><ul><li><strong>Admin:</strong> Full access to everything, including billing and settings</li><li><strong>Member:</strong> Full access to workspace content, can't change settings</li><li><strong>Guest:</strong> Limited access to specific projects or records</li></ul><h2>Per-system permissions</h2><p>Need more control? You can grant access to specific systems:</p><ul><li>Sales team → CRM + Pipeline only</li><li>Marketing team → Blog + Content only</li><li>Everyone → Notes + Projects + Chat</li></ul><h2>Transparent pricing</h2><p>We don't believe in per-seat gotchas. Every plan includes unlimited guests. Only full members count toward your seat count.</p>",
+          "content": "<h1>Invite everyone in your team</h1><p>Super is built for teams. Adding people takes seconds.</p><h2>Simple team management</h2><ol><li>Go to Settings → Team Members</li><li>Click \"Invite\"</li><li>Enter email addresses</li><li>Choose their role (Admin, Member, or Guest)</li><li>They get an email and can start immediately</li></ol><h2>Roles explained</h2><ul><li><strong>Admin:</strong> Full access to everything, including billing and settings</li><li><strong>Member:</strong> Full access to workspace content, can't change settings</li><li><strong>Guest:</strong> Limited access to specific projects or records</li></ul><h2>Per-system permissions</h2><p>Need more control? You can grant access to specific systems:</p><ul><li>Sales team → CRM + Pipeline only</li><li>Marketing team → Blog + Content only</li><li>Everyone → Notes + Projects + Chat</li></ul><h2>Mix and Match pricing</h2><p>Every member of your organization can be on a different plan. Give executives full access while agents get focused tools — you only pay for what each person needs.</p>",
           "icon": "👥"
+        }
+      },
+      {
+        "id": "note-data-storage",
+        "name": "Your data, your rules",
+        "status": "active",
+        "created_at": "2026-02-11T10:00:00Z",
+        "updated_at": "2026-02-15T10:00:00Z",
+        "data": {
+          "parent_note_id": "note-easy-start",
+          "content": "<h1>Your data, your rules</h1><p>Where your data lives matters. Super gives you complete control over data storage and ensures compliance with international regulations.</p><h2>Choose how your data is stored</h2><p>Super offers three flexible options to match your security and compliance needs:</p><h3>🌐 Shared Cloud</h3><ul><li>Multi-tenant infrastructure in <strong>US or EU</strong> data centers</li><li>Quick setup, no configuration needed</li><li>Enterprise-grade security included</li><li>Best for: Startups, small teams, most businesses</li></ul><h3>🏢 Dedicated Server</h3><ul><li>Your own <strong>isolated infrastructure</strong> — no shared resources</li><li>Choice of region: US, EU, or other locations</li><li>Enhanced performance and security</li><li>Best for: Mid-size companies, regulated industries</li></ul><h3>🔒 Self-Hosted (Your Own Server)</h3><ul><li>Run Super on <strong>your own infrastructure</strong></li><li>On-premises or your cloud (AWS, GCP, Azure)</li><li>Complete data sovereignty — data never leaves your control</li><li>Best for: Enterprises, government, healthcare, finance</li></ul><h2>Designed for compliance</h2><p>Super is built with regulatory requirements in mind. Whether you're subject to EU data protection laws, US privacy regulations, or industry-specific requirements, our flexible infrastructure lets you meet your compliance obligations.</p><h2>Security you can trust</h2><ul><li>End-to-end encryption for sensitive data</li><li>Encryption at rest and in transit</li><li>Regular third-party security audits</li><li>Granular access controls and full audit logs</li></ul><h2>You own your data</h2><p>Your data belongs to you. Always.</p><ul><li><strong>Export anytime</strong> — Download all your data in standard formats</li><li><strong>Delete on request</strong> — We remove everything, no questions asked</li><li><strong>No lock-in</strong> — Leave whenever you want, take everything with you</li></ul><h2>Scale as you grow</h2><p>Start with shared cloud today. Upgrade to dedicated or self-hosted as your needs evolve. Your data migrates seamlessly — no disruption, no data loss.</p>",
+          "icon": "🛡️"
+        }
+      },
+      {
+        "id": "note-pricing",
+        "name": "Mix & Match pricing",
+        "status": "active",
+        "created_at": "2026-02-12T10:00:00Z",
+        "updated_at": "2026-02-15T10:00:00Z",
+        "data": {
+          "parent_note_id": "note-easy-start",
+          "content": "<h1>Mix & Match pricing</h1><p>Every member of your organization can be on a different plan. Give executives full access while agents get focused tools — <strong>you only pay for what each person needs</strong>.</p><h2>Four plans, endless flexibility</h2><h3>Agent — €9/user/month</h3><p><em>Basic access for focused work</em></p><ul><li>✓ Team Chat</li><li>✓ Inbox</li></ul><p><strong>Limitations:</strong> No projects or records access. No AI features.</p><p>Perfect for: Support agents, assistants, team members who need communication tools only.</p><h3>Manager — €39/user/month</h3><p><em>Team collaboration + assigned work areas</em></p><ul><li>✓ Everything in Agent, plus:</li><li>✓ Projects</li><li>✓ Notes & Docs</li><li>✓ Files & Storage</li><li>✓ Calendar</li><li>✓ Up to 2 engines (e.g. Sales, HR)</li><li>✓ Basic AI Assistant</li></ul><p>Perfect for: Team leads, project managers, department heads.</p><h3>Executive — €89/user/month</h3><p><em>All engines, all features, Pro AI</em></p><ul><li>✓ Everything in Manager, plus:</li><li>✓ <strong>All Engines:</strong> Sales & CRM, Marketing & Content, Customer Experience, Finance & Invoicing, HR & People, Digital Presence</li><li>✓ Pro AI with larger token quota</li><li>✓ AI Agents & Automations</li></ul><p>Perfect for: Executives, founders, power users who need the full platform.</p><h3>Enterprise — Custom pricing</h3><p><em>For organizations that need control</em></p><ul><li>✓ Everything in Executive, plus:</li><li>✓ SSO / SAML</li><li>✓ Audit logs</li><li>✓ SOC 2 compliance</li><li>✓ Custom data retention</li><li>✓ Dedicated support</li><li>✓ Custom integrations</li><li>✓ SLA guarantee</li></ul><p>Perfect for: Large organizations, regulated industries, enterprises.</p><h2>Save 35% with yearly billing</h2><p>All prices shown are for yearly billing. Choose monthly if you prefer flexibility.</p><h2>No surprises</h2><ul><li>No implementation fees</li><li>No hidden costs</li><li>14-day free trial on all plans</li><li>Cancel anytime</li></ul>",
+          "icon": "💰"
         }
       },
       {
@@ -150,7 +174,7 @@
         "updated_at": "2026-02-15T10:00:00Z",
         "data": {
           "parent_note_id": "note-easy-use",
-          "content": "<h1>Ask the AI for help, or to do the work</h1><p>Super includes an AI assistant that actually understands your business. Not just generic AI – it knows your contacts, your projects, your notes.</p><h2>What can Super AI do?</h2><h3>Answer questions</h3><ul><li>\"What's the status of the Acme deal?\"</li><li>\"Who did we last talk to at Microsoft?\"</li><li>\"What tasks are overdue this week?\"</li></ul><h3>Take action</h3><ul><li>\"Create a follow-up task for the Stripe meeting\"</li><li>\"Draft an email to Sarah about the proposal\"</li><li>\"Add a note summarizing today's call\"</li></ul><h3>Analyze data</h3><ul><li>\"What's our average deal size this quarter?\"</li><li>\"Which sales rep has the highest close rate?\"</li><li>\"Show me contacts we haven't engaged in 30 days\"</li></ul><h2>Why Super AI is different</h2><p>Generic AI tools don't know your business. They give generic answers. Super AI:</p><ul><li>✅ Has full context of your workspace</li><li>✅ Can read and write your data</li><li>✅ Learns your terminology and preferences</li><li>✅ Gets smarter the more you use it</li></ul><p>Try it now – click the Assistant button in the top right.</p>",
+          "content": "<h1>Ask the AI for help, or to do the work</h1><p>Super includes an AI assistant that actually understands your business. Not just generic AI – it knows your contacts, your projects, your notes.</p><h2>What can Super AI do?</h2><h3>Answer questions</h3><ul><li>\"What's the status of the Acme deal?\"</li><li>\"Who did we last talk to at Microsoft?\"</li><li>\"What tasks are overdue this week?\"</li></ul><h3>Take action</h3><ul><li>\"Create a follow-up task for the Stripe meeting\"</li><li>\"Draft an email to Sarah about the proposal\"</li><li>\"Add a note summarizing today's call\"</li></ul><h3>Analyze data</h3><ul><li>\"What's our average deal size this quarter?\"</li><li>\"Which sales rep has the highest close rate?\"</li><li>\"Show me contacts we haven't engaged in 30 days\"</li></ul><h2>Why Super AI is different</h2><p>Generic AI tools don't know your business. They give generic answers. Super AI:</p><ul><li>✅ Has full context of your workspace</li><li>✅ Can read and write your data</li><li>✅ Learns your terminology and preferences</li><li>✅ Gets smarter the more you use it</li></ul>",
           "icon": "🤖"
         }
       },
@@ -460,7 +484,7 @@
       {
         "id": "task-roadmap-009",
         "name": "🏢 HR & Org Chart",
-        "status": "done",
+        "status": "review",
         "created_at": "2026-01-01T10:06:00Z",
         "updated_at": "2026-02-01T10:00:00Z",
         "data": {
@@ -526,80 +550,240 @@
     "crm": [
       {
         "id": "contact-001",
-        "name": "Elon Musk",
+        "name": "Elizabeth Bennet",
         "status": "active",
         "created_at": "2026-01-10T10:00:00Z",
         "updated_at": "2026-02-15T10:00:00Z",
         "data": {
-          "company": "SpaceX & Tesla",
-          "email": "elon@demo.super-ware.com",
-          "role": "CEO",
-          "type": "Lead"
-        }
-      },
-      {
-        "id": "contact-002",
-        "name": "Jeff Bezos",
-        "status": "active",
-        "created_at": "2026-01-11T10:00:00Z",
-        "updated_at": "2026-02-14T10:00:00Z",
-        "data": {
-          "company": "Blue Origin",
-          "email": "jeff@demo.super-ware.com",
-          "role": "Founder",
+          "company": "Pemberley Consulting",
+          "email": "elizabeth@pemberley-consulting.com",
+          "phone": "+44 20 7946 0123",
+          "role": "Managing Partner",
           "type": "Customer"
         }
       },
       {
+        "id": "contact-002",
+        "name": "Anna Karenina",
+        "status": "active",
+        "created_at": "2026-01-11T10:00:00Z",
+        "updated_at": "2026-02-14T10:00:00Z",
+        "data": {
+          "company": "Petersburg Media",
+          "email": "anna.karenina@petersburg-media.ru",
+          "phone": "+7 495 555 1234",
+          "role": "Creative Director",
+          "type": "Lead"
+        }
+      },
+      {
         "id": "contact-003",
-        "name": "Satya Nadella",
+        "name": "Scheherazade",
         "status": "active",
         "created_at": "2026-01-12T10:00:00Z",
         "updated_at": "2026-02-13T10:00:00Z",
         "data": {
-          "company": "Microsoft",
-          "email": "satya@demo.super-ware.com",
-          "role": "CEO",
+          "company": "1001 Nights Media",
+          "email": "scheherazade@1001nights.ae",
+          "phone": "+971 4 555 6789",
+          "role": "Chief Storytelling Officer",
           "type": "Partner"
         }
       },
       {
         "id": "contact-004",
-        "name": "Tim Cook",
+        "name": "Mulan Hua",
         "status": "active",
         "created_at": "2026-01-13T10:00:00Z",
         "updated_at": "2026-02-12T10:00:00Z",
         "data": {
-          "company": "Apple Inc.",
-          "email": "tim@demo.super-ware.com",
-          "role": "CEO",
-          "type": "Lead"
+          "company": "Guardian Defense",
+          "email": "mulan.hua@guardian-defense.cn",
+          "phone": "+86 10 5555 2345",
+          "role": "VP of Operations",
+          "type": "Customer"
         }
       },
       {
         "id": "contact-005",
-        "name": "Sundar Pichai",
+        "name": "Dulcinea del Toboso",
         "status": "active",
         "created_at": "2026-01-14T10:00:00Z",
         "updated_at": "2026-02-11T10:00:00Z",
         "data": {
-          "company": "Google/Alphabet",
-          "email": "sundar@demo.super-ware.com",
+          "company": "La Mancha Partners",
+          "email": "dulcinea@lamancha-partners.es",
+          "phone": "+34 91 555 3456",
+          "role": "Head of Client Relations",
+          "type": "Lead"
+        }
+      },
+      {
+        "id": "contact-006",
+        "name": "Nora Helmer",
+        "status": "active",
+        "created_at": "2026-01-15T10:00:00Z",
+        "updated_at": "2026-02-10T10:00:00Z",
+        "data": {
+          "company": "Dollhouse Ventures",
+          "email": "nora@dollhouse-ventures.no",
+          "phone": "+47 21 55 67 89",
+          "role": "Founder",
+          "type": "Partner"
+        }
+      },
+      {
+        "id": "contact-007",
+        "name": "Portia di Belmont",
+        "status": "active",
+        "created_at": "2026-01-16T10:00:00Z",
+        "updated_at": "2026-02-09T10:00:00Z",
+        "data": {
+          "company": "Venetian Legal Group",
+          "email": "portia@venetian-legal.it",
+          "phone": "+39 041 555 4567",
+          "role": "General Counsel",
+          "type": "Customer"
+        }
+      },
+      {
+        "id": "contact-008",
+        "name": "Úrsula Iguarán",
+        "status": "active",
+        "created_at": "2026-01-17T10:00:00Z",
+        "updated_at": "2026-02-08T10:00:00Z",
+        "data": {
+          "company": "Macondo Holdings",
+          "email": "ursula@macondo-holdings.co",
+          "phone": "+57 1 555 7890",
+          "role": "Matriarch & CEO",
+          "type": "Customer"
+        }
+      },
+      {
+        "id": "contact-009",
+        "name": "Sherlock Holmes",
+        "status": "active",
+        "created_at": "2026-01-18T10:00:00Z",
+        "updated_at": "2026-02-15T10:00:00Z",
+        "data": {
+          "company": "Baker Street Analytics",
+          "email": "sherlock@bakerstreet-analytics.com",
+          "phone": "+44 20 7221 1895",
+          "role": "Principal Consultant",
+          "type": "Partner"
+        }
+      },
+      {
+        "id": "contact-010",
+        "name": "Captain Nemo",
+        "status": "active",
+        "created_at": "2026-01-19T10:00:00Z",
+        "updated_at": "2026-02-14T10:00:00Z",
+        "data": {
+          "company": "Nautilus Innovations",
+          "email": "nemo@nautilus-innovations.com",
+          "phone": "+33 1 55 55 8901",
           "role": "CEO",
           "type": "Customer"
         }
       },
       {
-        "id": "contact-006",
-        "name": "Jensen Huang",
+        "id": "contact-011",
+        "name": "Jean Valjean",
         "status": "active",
-        "created_at": "2026-01-15T10:00:00Z",
+        "created_at": "2026-01-20T10:00:00Z",
+        "updated_at": "2026-02-13T10:00:00Z",
+        "data": {
+          "company": "Les Misérables Foundation",
+          "email": "jean.valjean@lesmiserables-foundation.fr",
+          "phone": "+33 1 55 55 2468",
+          "role": "Founder",
+          "type": "Partner"
+        }
+      },
+      {
+        "id": "contact-012",
+        "name": "Edmond Dantès",
+        "status": "active",
+        "created_at": "2026-01-21T10:00:00Z",
+        "updated_at": "2026-02-12T10:00:00Z",
+        "data": {
+          "company": "Monte Cristo Capital",
+          "email": "edmond@montecristo-capital.com",
+          "phone": "+33 1 55 55 1844",
+          "role": "Managing Director",
+          "type": "Lead"
+        }
+      },
+      {
+        "id": "contact-013",
+        "name": "Rodion Raskolnikov",
+        "status": "active",
+        "created_at": "2026-01-22T10:00:00Z",
+        "updated_at": "2026-02-11T10:00:00Z",
+        "data": {
+          "company": "Dostoevsky Institute",
+          "email": "raskolnikov@dostoevsky-institute.ru",
+          "phone": "+7 812 555 6677",
+          "role": "Head of Research",
+          "type": "Lead"
+        }
+      },
+      {
+        "id": "contact-014",
+        "name": "Don Quixote",
+        "status": "active",
+        "created_at": "2026-01-23T10:00:00Z",
         "updated_at": "2026-02-10T10:00:00Z",
         "data": {
-          "company": "NVIDIA",
-          "email": "jensen@demo.super-ware.com",
-          "role": "CEO",
+          "company": "Impossible Dreams Ventures",
+          "email": "quixote@impossible-dreams.es",
+          "phone": "+34 91 555 1605",
+          "role": "Visionary Partner",
+          "type": "Lead"
+        }
+      },
+      {
+        "id": "contact-015",
+        "name": "Ishmael Coffin",
+        "status": "active",
+        "created_at": "2026-01-24T10:00:00Z",
+        "updated_at": "2026-02-09T10:00:00Z",
+        "data": {
+          "company": "Pequod Maritime",
+          "email": "ishmael@pequod-maritime.com",
+          "phone": "+1 508 555 1851",
+          "role": "Director of Exploration",
+          "type": "Customer"
+        }
+      },
+      {
+        "id": "contact-016",
+        "name": "Rama Ayodhya",
+        "status": "active",
+        "created_at": "2026-01-25T10:00:00Z",
+        "updated_at": "2026-02-08T10:00:00Z",
+        "data": {
+          "company": "Dharma Enterprises",
+          "email": "rama@dharma-enterprises.in",
+          "phone": "+91 11 5555 3456",
+          "role": "Chairman",
           "type": "Partner"
+        }
+      },
+      {
+        "id": "contact-017",
+        "name": "Juan Dahlmann",
+        "status": "active",
+        "created_at": "2026-01-26T10:00:00Z",
+        "updated_at": "2026-02-07T10:00:00Z",
+        "data": {
+          "company": "El Sur Literary Fund",
+          "email": "juan.dahlmann@elsur-fund.ar",
+          "phone": "+54 11 5555 1953",
+          "role": "Director",
+          "type": "Lead"
         }
       }
     ],
@@ -936,6 +1120,13 @@
               "to": [{ "name": "You", "email": "you@company.com" }],
               "timestamp": "2026-02-13T10:20:00Z",
               "body_html": "<div style='font-family: -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.6; color: #1a1a1a;'><p style='margin: 0 0 16px 0;'>Hi!</p><p style='margin: 0 0 16px 0;'>Thanks SO much for telling me about Super at the conference last month. <strong>I finally pulled the trigger and signed up!</strong></p><p style='margin: 0 0 16px 0;'>The onboarding was incredible — I imported our entire Notion workspace and HubSpot contacts in like 20 minutes. Everything just... works together now.</p><p style='margin: 0 0 16px 0; padding: 12px 16px; background: #fefce8; border-left: 3px solid #eab308; border-radius: 0 8px 8px 0;'>Quick question: do you know if team seats include access to all modules? Want to make sure our designers can use the project boards.</p><p style='margin: 0 0 24px 0;'>Thanks again!</p><div style='padding-top: 16px; border-top: 1px solid #e5e7eb;'><p style='margin: 0; font-weight: 600; color: #1a1a1a;'>Lisa Park</p><p style='margin: 4px 0 0 0; font-size: 13px; color: #6b7280;'>Founder, Growth Agency</p><p style='margin: 4px 0 0 0; font-size: 13px; color: #6b7280;'>lisa.park@growthagency.co · growthagency.co</p></div></div>"
+            },
+            {
+              "id": "msg-contact-lisa-002",
+              "from": { "name": "You", "email": "you@company.com" },
+              "to": [{ "name": "Lisa Park", "email": "lisa.park@growthagency.co" }],
+              "timestamp": "2026-02-13T14:45:00Z",
+              "body_html": "<div style='font-family: -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.6; color: #1a1a1a;'><p style='margin: 0 0 16px 0;'>Hey Lisa!</p><p style='margin: 0 0 16px 0;'>Great question! One of the things I love about Super is how flexible the seat options are.</p><p style='margin: 0 0 16px 0;'>Here's the deal: <strong>you can customize what each seat type has access to</strong>. So for your designers, you could give them a seat that includes project boards and notes, but maybe skip the CRM or pipeline modules they don't need.</p><p style='margin: 0 0 16px 0; padding: 12px 16px; background: #f0fdf4; border-left: 3px solid #22c55e; border-radius: 0 8px 8px 0;'>This means you're not paying for features your team won't use. You can create different seat types — like \"Designer\", \"Sales\", \"Full Access\" — each with exactly the modules they need.</p><p style='margin: 0 0 16px 0;'>So yes, your designers can absolutely use the project boards! And you'll only pay for what they actually need access to.</p><p style='margin: 0 0 24px 0;'>Let me know if you want me to walk you through setting up custom seat types — it takes like 2 minutes!</p><div style='padding-top: 16px; border-top: 1px solid #e5e7eb;'><p style='margin: 0; font-weight: 600; color: #1a1a1a;'>Cheers!</p></div></div>"
             }
           ]
         },

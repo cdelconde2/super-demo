@@ -104,6 +104,15 @@ export function NoteEditor({ note, notes, onUpdate, onNavigateToNote, saving }: 
   const saveTimeoutRef = useRef<NodeJS.Timeout | null>(null)
   const lastSavedContentRef = useRef<string>("")
   const editorContainerRef = useRef<HTMLDivElement>(null)
+  
+  // Keep a stable reference to onNavigateToNote for use in extensions
+  const onNavigateToNoteRef = useRef(onNavigateToNote)
+  onNavigateToNoteRef.current = onNavigateToNote
+  
+  // Stable callback wrapper that uses the ref
+  const handleNavigateToNote = useCallback((noteId: string) => {
+    onNavigateToNoteRef.current?.(noteId)
+  }, [])
 
   // Search notes for # references
   const searchNotes = useCallback((query: string): MentionItem[] => {
@@ -153,6 +162,7 @@ export function NoteEditor({ note, notes, onUpdate, onNavigateToNote, saving }: 
       SlashCommands,
       MentionExtension.configure({
         searchNotes,
+        onNavigateToNote: handleNavigateToNote,
       }),
     ],
     content: note.data?.content || "<h1></h1>",
@@ -192,23 +202,53 @@ export function NoteEditor({ note, notes, onUpdate, onNavigateToNote, saving }: 
     },
   })
 
-  // Listen for mention clicks
+  // Listen for mention clicks using event delegation
   useEffect(() => {
     const container = editorContainerRef.current
     if (!container) return
 
-    const handleMentionClick = (e: Event) => {
-      const detail = (e as CustomEvent).detail
-      if (detail.type === "note" && detail.id && onNavigateToNote) {
-        onNavigateToNote(detail.id)
+    const handleMentionClick = (e: MouseEvent) => {
+      // Find if the click was on a mention element or its child
+      const target = e.target as HTMLElement
+      
+      // Check for data-mention attribute (TipTap node view)
+      let mentionEl = target.closest('[data-mention]') as HTMLElement | null
+      
+      // Also check for .mention class (in case rendered differently)
+      if (!mentionEl) {
+        mentionEl = target.closest('.mention') as HTMLElement | null
+      }
+      
+      if (mentionEl) {
+        const noteId = mentionEl.getAttribute('data-id')
+        const noteType = mentionEl.getAttribute('data-type')
+        
+        if (noteType === 'note' && noteId) {
+          e.preventDefault()
+          e.stopPropagation()
+          handleNavigateToNote(noteId)
+        }
       }
     }
 
-    container.addEventListener("mention:click", handleMentionClick)
-    return () => {
-      container.removeEventListener("mention:click", handleMentionClick)
+    // Also listen for custom events (from TipTap node views)
+    const handleCustomMentionClick = (e: Event) => {
+      const detail = (e as CustomEvent).detail
+      if (detail.type === "note" && detail.id) {
+        handleNavigateToNote(detail.id)
+      }
     }
-  }, [onNavigateToNote])
+
+    // Use capture phase to intercept clicks before ProseMirror handles them
+    container.addEventListener("click", handleMentionClick, true)
+    container.addEventListener("mousedown", handleMentionClick, true)
+    container.addEventListener("mention:click", handleCustomMentionClick)
+    return () => {
+      container.removeEventListener("click", handleMentionClick, true)
+      container.removeEventListener("mousedown", handleMentionClick, true)
+      container.removeEventListener("mention:click", handleCustomMentionClick)
+    }
+  }, [handleNavigateToNote])
 
   // Update content when note changes
   useEffect(() => {
@@ -438,7 +478,23 @@ export function NoteEditor({ note, notes, onUpdate, onNavigateToNote, saving }: 
       </div>
 
       {/* Editor Content */}
-      <div className="flex-1 overflow-y-auto" ref={editorContainerRef}>
+      <div 
+        className="flex-1 overflow-y-auto" 
+        ref={editorContainerRef}
+        onClick={(e) => {
+          const target = e.target as HTMLElement
+          const mentionEl = target.closest('[data-mention]') || target.closest('.mention')
+          if (mentionEl) {
+            const noteId = mentionEl.getAttribute('data-id')
+            const noteType = mentionEl.getAttribute('data-type')
+            if (noteType === 'note' && noteId) {
+              e.preventDefault()
+              e.stopPropagation()
+              handleNavigateToNote(noteId)
+            }
+          }
+        }}
+      >
         <div className="max-w-3xl mx-auto px-8 py-8">
           {/* Note icon */}
           {note.data?.icon && (

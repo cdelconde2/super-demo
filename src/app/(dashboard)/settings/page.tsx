@@ -24,8 +24,28 @@ export default function SettingsPage() {
 
   const handleResetDemo = async () => {
     if (confirm("Reset the demo to its initial state? All your local changes will be lost.")) {
-      await resetToDefaults()
-      resetDemo()
+      console.log('[Settings] Starting full reset...')
+      
+      // Delete ALL IndexedDB databases to ensure clean slate
+      if (typeof indexedDB !== 'undefined') {
+        const databases = await indexedDB.databases()
+        console.log('[Settings] Found databases:', databases)
+        for (const db of databases) {
+          if (db.name) {
+            console.log('[Settings] Deleting database:', db.name)
+            indexedDB.deleteDatabase(db.name)
+          }
+        }
+      }
+      
+      // Clear localStorage and sessionStorage too
+      localStorage.clear()
+      sessionStorage.clear()
+      
+      console.log('[Settings] All storage cleared, reloading...')
+      
+      // Force hard reload bypassing cache
+      window.location.href = window.location.origin + '/crm?reset=' + Date.now()
     }
   }
 

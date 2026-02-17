@@ -78,7 +78,9 @@ interface DemoSyncProviderProps {
 async function loadDemoDataBundle(cache: DemoLocalCache, bundleUrl: string): Promise<void> {
   console.log('[DemoSync] Loading demo data bundle...')
   
-  const response = await fetch(bundleUrl)
+  // Add cache-busting query parameter to force fresh data
+  const cacheBustUrl = `${bundleUrl}?t=${Date.now()}`
+  const response = await fetch(cacheBustUrl, { cache: 'no-store' })
   if (!response.ok) {
     throw new Error(`Failed to load demo data: ${response.status}`)
   }
@@ -217,29 +219,23 @@ export function DemoSyncProvider({
 
   // Reset to default demo data
   const resetToDefaults = useCallback(async (): Promise<void> => {
-    if (!cache) return
-    
     console.log('[DemoSync] Resetting to default demo data...')
     setIsLoading(true)
     setStatus('loading')
     
     try {
-      // Clear all cached data
-      await cache.clear()
+      // Delete the entire database for a complete reset
+      await DemoLocalCache.deleteDatabase()
       
-      // Reload demo data bundle
-      await loadDemoDataBundle(cache, bundleUrl)
-      
-      setStatus('ready')
-      setError(null)
+      // Force a hard reload to reinitialize everything
+      window.location.reload()
     } catch (err) {
       console.error('[DemoSync] Reset error:', err)
       setError(err instanceof Error ? err.message : 'Failed to reset demo')
       setStatus('error')
-    } finally {
       setIsLoading(false)
     }
-  }, [cache, bundleUrl])
+  }, [])
 
   // Get entity schemas
   const getEntitySchemas = useCallback(async (): Promise<EntitySchema[] | null> => {
