@@ -66,7 +66,7 @@ const systemInfo: Record<string, { name: string; description: string; features: 
     ],
   },
   post: {
-    name: "Post",
+    name: "Posts",
     description: "One place to schedule everything. Social media, blog posts, and email campaigns.",
     section: "Marketing",
     features: [

@@ -21,8 +21,8 @@ export default function CompanyPage() {
 
   const stats = [
     { label: "Notes", value: "6", icon: StickyNote, href: "/notes", color: "bg-amber-500" },
-    { label: "Projects", value: "3", icon: FolderKanban, href: "/projects", color: "bg-blue-500" },
-    { label: "Contacts", value: "6", icon: Users, href: "/crm", color: "bg-emerald-500" },
+    { label: "Projects", value: "2", icon: FolderKanban, href: "/projects", color: "bg-blue-500" },
+    { label: "Contacts", value: "17", icon: Users, href: "/crm", color: "bg-emerald-500" },
     { label: "Deals", value: "6", icon: GitBranch, href: "/pipeline", color: "bg-violet-500" },
     { label: "Blog Posts", value: "4", icon: Rss, href: "/blogs", color: "bg-pink-500" },
     { label: "Conversations", value: "4", icon: MessageSquare, href: "/chat", color: "bg-teal-500" },

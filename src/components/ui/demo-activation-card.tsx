@@ -90,8 +90,8 @@ export function DemoActivationCard({
   const colors = getSectionColors(section)
 
   return (
-    <div className={`flex-1 flex items-center justify-center p-8 bg-gradient-to-br from-slate-50 via-white to-slate-50 ${className}`}>
-      <div className="max-w-xl w-full">
+    <div className={`flex-1 overflow-y-auto p-8 bg-gradient-to-br from-slate-50 via-white to-slate-50 ${className}`}>
+      <div className="max-w-xl w-full mx-auto min-h-full flex flex-col justify-center">
         {/* Main Card */}
         <div className="bg-white rounded-2xl border border-slate-200 shadow-xl shadow-slate-200/50 overflow-hidden">
           {/* Header with gradient */}

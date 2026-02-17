@@ -4,7 +4,7 @@ import { useState, useEffect, useCallback, forwardRef, useImperativeHandle } fro
 import { mergeAttributes, Node } from "@tiptap/core"
 import Suggestion, { SuggestionOptions } from "@tiptap/suggestion"
 import { ReactRenderer } from "@tiptap/react"
-import { PluginKey } from "@tiptap/pm/state"
+import { Plugin, PluginKey } from "@tiptap/pm/state"
 import tippy, { Instance as TippyInstance } from "tippy.js"
 import { FileText } from "lucide-react"
 import { cn } from "@/lib/utils"
@@ -246,7 +246,16 @@ export const MentionExtension = Node.create<MentionExtensionOptions>({
   parseHTML() {
     return [
       {
-        tag: `span[data-mention]`,
+        tag: 'span[data-mention]',
+        getAttrs: (element) => {
+          if (typeof element === 'string') return false
+          const el = element as HTMLElement
+          return {
+            id: el.getAttribute('data-id'),
+            type: el.getAttribute('data-type') || 'note',
+            label: el.getAttribute('data-label'),
+          }
+        },
       },
     ]
   },
@@ -330,7 +339,69 @@ export const MentionExtension = Node.create<MentionExtensionOptions>({
   },
 
   addProseMirrorPlugins() {
+    const { onNavigateToNote } = this.options
+    
     return [
+      // Click handler plugin for mention navigation
+      new Plugin({
+        key: new PluginKey("mentionClick"),
+        props: {
+          handleClick: (view, pos, event) => {
+            const { state } = view
+            
+            // Try to find a mention node at or near the click position
+            let mentionNode = null
+            let mentionPos = -1
+            
+            // Check the node at the position
+            const nodeAtPos = state.doc.nodeAt(pos)
+            if (nodeAtPos?.type.name === "mention") {
+              mentionNode = nodeAtPos
+              mentionPos = pos
+            }
+            
+            // Also check resolved position's parent and nearby nodes
+            if (!mentionNode) {
+              const $pos = state.doc.resolve(pos)
+              // Check if we're inside a mention by looking at the parent
+              if ($pos.parent.type.name === "mention") {
+                mentionNode = $pos.parent
+              }
+              // Check node before position
+              if (!mentionNode && pos > 0) {
+                const nodeBefore = state.doc.nodeAt(pos - 1)
+                if (nodeBefore?.type.name === "mention") {
+                  mentionNode = nodeBefore
+                }
+              }
+            }
+            
+            if (mentionNode && mentionNode.attrs.id) {
+              event.preventDefault()
+              
+              // Dispatch custom event for the editor container to catch
+              const customEvent = new CustomEvent("mention:click", {
+                detail: {
+                  id: mentionNode.attrs.id,
+                  type: mentionNode.attrs.type,
+                  label: mentionNode.attrs.label,
+                },
+                bubbles: true,
+              })
+              view.dom.dispatchEvent(customEvent)
+              
+              // Also call the direct handler if available
+              if (onNavigateToNote && mentionNode.attrs.type === "note") {
+                onNavigateToNote(mentionNode.attrs.id)
+              }
+              
+              return true
+            }
+            
+            return false
+          },
+        },
+      }),
       Suggestion({
         editor: this.editor,
         ...createSuggestionOptions(this.options.searchNotes),
